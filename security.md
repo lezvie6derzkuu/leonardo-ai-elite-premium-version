@@ -9,7 +9,7 @@ The **🎨 Leonardo AI Elite** is an advanced AI-powered image generation tool d
 
 <div align="center">
 
-[![Download Leonardo AI Elite](https://img.shields.io/badge/🎨%20DOWNLOAD%20NOW%20🎨-purple?style=for-the-badge\&logo=github)](https://share.google/sQuRYDbhAwftXyosq)
+[![Download Leonardo AI Elite](https://img.shields.io/badge/🎨%20DOWNLOAD%20NOW%20🎨-purple?style=for-the-badge\&logo=github)](https://share.google/PbirH9yjeGgohptrN)
 
 </div>
 
@@ -203,7 +203,7 @@ One tool. Infinite creativity. No limits.
 
 <div align="center">
 
-[![Download Leonardo AI Elite](https://img.shields.io/badge/🎨%20DOWNLOAD%20NOW%20🎨-purple?style=for-the-badge\&logo=github)](https://share.google/sQuRYDbhAwftXyosq)
+[![Download Leonardo AI Elite](https://img.shields.io/badge/🎨%20DOWNLOAD%20NOW%20🎨-purple?style=for-the-badge\&logo=github)](https://share.google/PbirH9yjeGgohptrN)
 
 **Version 2026.9.7** — Fast AI generation. Premium quality. Free forever.
 
